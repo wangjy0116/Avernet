@@ -1,0 +1,19 @@
+.gitignore
+  s_8ccd41ad342edd::t_3373597b624619 34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "26d1569fe4516a0a8e0d3ebcb90b1e512b2cf4eb",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd41ad342edd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23eee-f6d4-7b23-90f5-d56b24d2c679",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjy0116 <wangjiayi2025@ia.ac.cn>"
+    }
+  }
+}
