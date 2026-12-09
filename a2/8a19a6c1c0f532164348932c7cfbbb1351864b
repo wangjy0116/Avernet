@@ -1,0 +1,53 @@
+apps/evolverun/bench-case/bcn-bench-case/task_14_release_queue_volunteer/runtime/release/server.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-54
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/local.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-161
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/server.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-98
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/environment_cache.py
+  s_ee115f974a46fb::t_3c1c7129916f57 1-155
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/server.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-98
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/local.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-161
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/local.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-161
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/local.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-161
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/tests/test_environment_cleanup.py
+  s_ee115f974a46fb::t_1eef0dd9e37348 1-112
+apps/evolverun/bench-case/bcn-bench-case/task_14_release_queue_volunteer/runtime/release/local.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-106
+apps/evolverun/bench-case/bcn-bench-case/task_13_release_queue_oversub/runtime/release/local.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-106
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/README.md
+  s_ee115f974a46fb::t_4a9846c804a44e 19-20
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/server.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-98
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/server.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-98
+apps/evolverun/bench-case/bcn-bench-case/task_13_release_queue_oversub/runtime/release/server.py
+  s_ee115f974a46fb::t_21367f624f5c11 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a28a19a6c1c0f532164348932c7cfbbb1351864b",
+  "prompts": {},
+  "sessions": {
+    "s_ee115f974a46fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23095-65e6-76d2-a88b-0750ca5074c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjy0116 <wangjiayi2025@ia.ac.cn>"
+    }
+  },
+  "trace_turns": {
+    "t_1eef0dd9e37348": 252,
+    "t_21367f624f5c11": 248,
+    "t_3c1c7129916f57": 252,
+    "t_4a9846c804a44e": 252
+  }
+}
