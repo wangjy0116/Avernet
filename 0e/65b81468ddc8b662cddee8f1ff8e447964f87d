@@ -1,0 +1,14 @@
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/direct_runtime.py
+  h_0716bed2d0f157 122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0e65b81468ddc8b662cddee8f1ff8e447964f87d",
+  "prompts": {},
+  "humans": {
+    "h_0716bed2d0f157": {
+      "author": "wangjy0116 <wangjiayi2025@ia.ac.cn>"
+    }
+  }
+}
