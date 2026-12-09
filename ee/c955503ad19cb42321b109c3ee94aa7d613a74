@@ -1,0 +1,31 @@
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/README.md
+  s_ee115f974a46fb::t_d422e3b3ab5684 19-20
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/agents.py
+  s_ee115f974a46fb::t_f8995977cc09df 8,31,74-78,122,124-128,133-137,150-154
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/tests/test_v3.py
+  s_ee115f974a46fb::t_8407f486ac14ce 133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "eec955503ad19cb42321b109c3ee94aa7d613a74",
+  "prompts": {},
+  "sessions": {
+    "s_ee115f974a46fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23095-65e6-76d2-a88b-0750ca5074c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjy0116 <wangjiayi2025@ia.ac.cn>"
+    }
+  },
+  "trace_turns": {
+    "t_5ed1f3cbb7116f": 253,
+    "t_b0be2d3e01d45c": 259,
+    "t_d04074bcde3025": 259,
+    "t_d832b7ea6049d6": 255,
+    "t_f737c2e74be592": 255,
+    "t_f909d34ee82139": 255
+  }
+}
