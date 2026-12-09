@@ -1,0 +1,289 @@
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/README.md
+  s_ee115f974a46fb::t_d422e3b3ab5684 19
+  s_ee115f974a46fb::t_01a2181bab6a60 20
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/runtime.py
+  s_ee115f974a46fb::t_3bd299e28d1475 1-19,58-89
+  s_ee115f974a46fb::t_8ca257e83473f9 20-57
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/README.md
+  s_ee115f974a46fb::t_985c505711dc0c 1-17
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/callum/TOOLS.md
+  s_ee115f974a46fb::t_9e1f8ba7984746 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/backend.py
+  s_ee115f974a46fb::t_e3493abbc95797 1-12,105-108
+  s_ee115f974a46fb::t_8ca257e83473f9 13-104
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/bex/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+  s_ee115f974a46fb::t_8cae7262ded66b 1-26,28-29
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/marte/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+  s_ee115f974a46fb::t_5b9c486033c681 1-26,28-29
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/README.md
+  s_ee115f974a46fb::t_31f65f08345256 1-2
+  s_ee115f974a46fb::t_985c505711dc0c 3-15
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/camille/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+  s_ee115f974a46fb::t_f336a62e2411fa 1-29,31-32
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/nia/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+  s_ee115f974a46fb::t_e20de4a400046b 1-26,28-29
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/__init__.py
+  s_ee115f974a46fb::t_985c505711dc0c 1
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/factory.py
+  s_ee115f974a46fb::t_953c04c3da6a95 1-15
+  s_ee115f974a46fb::t_8ca257e83473f9 16
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/environment_cache.py
+  s_ee115f974a46fb::t_62160dff01cd6e 31-123
+  s_ee115f974a46fb::t_218fe36fd2e5bf 1-30,124-155
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/runtime.py
+  s_ee115f974a46fb::t_8ca257e83473f9 20-57
+  s_ee115f974a46fb::t_5335654a4821a4 1-19,58-89
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles-solo/travel_assistant/TOOLS.md
+  s_ee115f974a46fb::t_aaf45f5b3bc6fc 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/petra/TOOLS.md
+  s_ee115f974a46fb::t_fb1ee50609d57e 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles-solo/shopping_assistant/TOOLS.md
+  s_ee115f974a46fb::t_76f2812fa2c0c8 1-29,31-32
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/README.md
+  s_ee115f974a46fb::t_985c505711dc0c 1-17
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/ruben/TOOLS.md
+  s_ee115f974a46fb::t_aea6576487910a 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles/darius/TOOLS.md
+  s_ee115f974a46fb::t_3fe0196a360828 1-29,31-34
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/beatriz/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+  s_ee115f974a46fb::t_a7194376d60d14 1-29,31-32
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/agents.py
+  s_ee115f974a46fb::t_868196f94f9a15 128-132
+  s_ee115f974a46fb::t_f8995977cc09df 8,117,119-123
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/server.py
+  s_ee115f974a46fb::t_ff459ad17780c9 1-18,55-90
+  s_ee115f974a46fb::t_8ca257e83473f9 19-54
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/backend.py
+  s_ee115f974a46fb::t_8ca257e83473f9 22-130
+  s_ee115f974a46fb::t_5fb744cf977364 1-21,131-135
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/direct_runtime.py
+  s_ee115f974a46fb::t_cf65ca6b4d52d7 53,78,86,92
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/priyesh/TOOLS.md
+  s_ee115f974a46fb::t_c7da8849969b18 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/server.py
+  s_ee115f974a46fb::t_2e41a24670eddb 1-18,55-90
+  s_ee115f974a46fb::t_8ca257e83473f9 19-54
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/upstream.py
+  s_ee115f974a46fb::t_8ca257e83473f9 56-61
+  s_ee115f974a46fb::t_084799734c3177 1-55
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/case.md
+  s_ee115f974a46fb::t_84d5bf71a30ba6 3-5
+  s_ee115f974a46fb::t_75ab34ce4279db 375-426
+  s_ee115f974a46fb::t_8ca257e83473f9 1,6-337,427-446
+  s_ee115f974a46fb::t_ecadb0a421375e 2
+  s_ee115f974a46fb::t_1a2ffa497f2a9a 338-372
+  s_ee115f974a46fb::t_985c505711dc0c 373-374
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/odette/TOOLS.md
+  s_ee115f974a46fb::t_4da3e629c58f65 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/theo/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+  s_ee115f974a46fb::t_e1406cb639ffe3 1-26,28-29
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/controls.py
+  s_ee115f974a46fb::t_f701aa85e41ee9 1-66,74,76-77
+  s_ee115f974a46fb::t_985c505711dc0c 67-73,75
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/factory.py
+  s_ee115f974a46fb::t_8ca257e83473f9 16
+  s_ee115f974a46fb::t_9c1967ff6a6f97 1-15
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel_lib/backend.py
+  s_ee115f974a46fb::t_12d04c83ca5364 1-4
+  s_ee115f974a46fb::t_709bf059a8ba70 5-7
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles-solo/travel_assistant/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+  s_ee115f974a46fb::t_4fcd511b6fb4c9 1-26,28-29
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/teo/TOOLS.md
+  s_ee115f974a46fb::t_ac2cca67da0fe2 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/local.py
+  s_ee115f974a46fb::t_8ca257e83473f9 47-72
+  s_ee115f974a46fb::t_50bf50b2c9e9e0 1-46,73-146
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/case.md
+  s_ee115f974a46fb::t_bdfe36be67827c 338-372
+  s_ee115f974a46fb::t_85795aa52a5f05 3-5
+  s_ee115f974a46fb::t_44f58009b737a4 2
+  s_ee115f974a46fb::t_41d098e96bae39 375-426
+  s_ee115f974a46fb::t_985c505711dc0c 373-374
+  s_ee115f974a46fb::t_8ca257e83473f9 1,6-337,427-446
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/README.md
+  s_ee115f974a46fb::t_985c505711dc0c 3-15
+  s_ee115f974a46fb::t_2f5f6bc2b49494 1-2
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/maribel/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+  s_ee115f974a46fb::t_f97a425b52d9a5 1-29,31-32
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping_lib/backend.py
+  s_ee115f974a46fb::t_aea8cae642c76d 1-6
+  s_ee115f974a46fb::t_8ca257e83473f9 7-9
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping_lib/runtime.py
+  s_ee115f974a46fb::t_ebe179a3938285 1-4
+  s_ee115f974a46fb::t_8ca257e83473f9 5-6
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/dora/TOOLS.md
+  s_ee115f974a46fb::t_46ab9f7cc3c2f0 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/grading.py
+  s_ee115f974a46fb::t_149d73e37d2b93 70
+  s_ee115f974a46fb::t_381ee0110f13ef 1-15,18-69,71-78
+  s_ee115f974a46fb::t_985c505711dc0c 16-17
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/jonas/TOOLS.md
+  s_ee115f974a46fb::t_f496a7ae2df604 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/runtime.py
+  s_ee115f974a46fb::t_8ca257e83473f9 1-16
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/case.md
+  s_ee115f974a46fb::t_be7d5d8230c76e 339-370
+  s_ee115f974a46fb::t_985c505711dc0c 371-433
+  s_ee115f974a46fb::t_8ca257e83473f9 1,6-338,454-473
+  s_ee115f974a46fb::t_5c46bca3e31dff 434-453
+  s_ee115f974a46fb::t_0444172c8d68d0 3-5
+  s_ee115f974a46fb::t_bc361b4664f484 2
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/tests/test_v3.py
+  s_ee115f974a46fb::t_8407f486ac14ce 133
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/controls.py
+  s_ee115f974a46fb::t_985c505711dc0c 74-77
+  s_ee115f974a46fb::t_fb81d3a1b33757 1-73,78-83
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/runtime.py
+  s_ee115f974a46fb::t_39d2ca3d664f4f 1-19,58-89
+  s_ee115f974a46fb::t_8ca257e83473f9 20-57
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/upstream.py
+  s_ee115f974a46fb::t_8ca257e83473f9 56-61
+  s_ee115f974a46fb::t_9c1f4b1110cb87 1-55
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping_lib/runtime.py
+  s_ee115f974a46fb::t_493c1fae5499e8 1-4
+  s_ee115f974a46fb::t_8ca257e83473f9 5-6
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/local.py
+  s_ee115f974a46fb::t_8ca257e83473f9 47-72
+  s_ee115f974a46fb::t_28757ace8645c8 1-46,73-146
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/wes/TOOLS.md
+  s_ee115f974a46fb::t_eca046de0e0e5b 1-29,31-32
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/backend.py
+  s_ee115f974a46fb::t_8ca257e83473f9 13-104
+  s_ee115f974a46fb::t_76761d028534b0 1-12,105-108
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping_lib/backend.py
+  s_ee115f974a46fb::t_8ca257e83473f9 8-10
+  s_ee115f974a46fb::t_01c5786e5b51b5 1-7
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/sunniva/TOOLS.md
+  s_ee115f974a46fb::t_18a39bc4a57b60 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/noor/TOOLS.md
+  s_ee115f974a46fb::t_39e5370d206c43 1-29,31-32
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/harriet/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+  s_ee115f974a46fb::t_1b97a65226858d 1-29,31-32
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/runtime.py
+  s_ee115f974a46fb::t_8ca257e83473f9 20-57
+  s_ee115f974a46fb::t_49ac24144d59c7 1-19,58-89
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/factory.py
+  s_ee115f974a46fb::t_81a2120ed57b91 1-15
+  s_ee115f974a46fb::t_8ca257e83473f9 16
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/server.py
+  s_ee115f974a46fb::t_6a66eb8272d001 1-18,55-90
+  s_ee115f974a46fb::t_8ca257e83473f9 19-54
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/case.md
+  s_ee115f974a46fb::t_b355cd372da959 2
+  s_ee115f974a46fb::t_8ca257e83473f9 1,6-338,458-477
+  s_ee115f974a46fb::t_fe290a8ec09887 3-5
+  s_ee115f974a46fb::t_72c642255f2808 339-369
+  s_ee115f974a46fb::t_fcd5e5dbd9c634 389-457
+  s_ee115f974a46fb::t_985c505711dc0c 370-388
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/controls.py
+  s_ee115f974a46fb::t_985c505711dc0c 57-60
+  s_ee115f974a46fb::t_e5166fa82e2e97 1-56,61-66
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/__init__.py
+  s_ee115f974a46fb::t_985c505711dc0c 1
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/backend.py
+  s_ee115f974a46fb::t_e6cbda2d8956fc 1-21,131-135
+  s_ee115f974a46fb::t_8ca257e83473f9 22-130
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/controls.py
+  s_ee115f974a46fb::t_af8c9effc10cbb 1-66,74,76-77
+  s_ee115f974a46fb::t_985c505711dc0c 67-73,75
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles/wen/TOOLS.md
+  s_ee115f974a46fb::t_3a7cdb581fcd87 1-29,31-34
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles/elena/TOOLS.md
+  s_ee115f974a46fb::t_958a8f56d1e0e3 1-29,31-34
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/runtime.py
+  s_ee115f974a46fb::t_4f386ed3611e7c 9-19
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/hana/TOOLS.md
+  s_ee115f974a46fb::t_65198a1c3bddb3 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/factory.py
+  s_ee115f974a46fb::t_8ca257e83473f9 16
+  s_ee115f974a46fb::t_4c705b8570d795 1-15
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/local.py
+  s_ee115f974a46fb::t_e2a78fedba05e1 1-46,73-146
+  s_ee115f974a46fb::t_8ca257e83473f9 47-72
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/server.py
+  s_ee115f974a46fb::t_8ca257e83473f9 19-54
+  s_ee115f974a46fb::t_e3b9c5315ed882 1-18,55-90
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/backend.py
+  s_ee115f974a46fb::t_8ca257e83473f9 22-130
+  s_ee115f974a46fb::t_77c5def35bd0d3 1-21,131-135
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/sofie/TOOLS.md
+  s_ee115f974a46fb::t_9bb63516ca0728 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles-solo/shopping_assistant/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+  s_ee115f974a46fb::t_129378774f10dd 1-29,31-34
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/runtime.py
+  s_ee115f974a46fb::t_8ca257e83473f9 1-16
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/grading.py
+  s_ee115f974a46fb::t_985c505711dc0c 16-17
+  s_ee115f974a46fb::t_000d3fbb792d6d 1-15,18-69,71-78
+  s_ee115f974a46fb::t_149d73e37d2b93 70
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/backend.py
+  s_ee115f974a46fb::t_f839099a64db06 1-21,131-135
+  s_ee115f974a46fb::t_8ca257e83473f9 22-130
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/milan/TOOLS.md
+  s_ee115f974a46fb::t_62e436c51e67ca 1-26,28-29
+  s_ee115f974a46fb::t_709bf059a8ba70 27
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles/tomas/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+  s_ee115f974a46fb::t_3079468c2def27 1-29,31-34
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/dana/TOOLS.md
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+  s_ee115f974a46fb::t_86fba4d403f449 1-29,31-32
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/local.py
+  s_ee115f974a46fb::t_b1f3b2aeea5ead 1-46,73-146
+  s_ee115f974a46fb::t_8ca257e83473f9 47-72
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/julien/TOOLS.md
+  s_ee115f974a46fb::t_9f9152f8d6e3cf 1-29,31-32
+  s_ee115f974a46fb::t_709bf059a8ba70 30
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel_lib/backend.py
+  s_ee115f974a46fb::t_709bf059a8ba70 5-7
+  s_ee115f974a46fb::t_55955fdc941109 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2000743d6816b7bc0f30dc7734514810c64007f0",
+  "prompts": {},
+  "humans": {
+    "h_0716bed2d0f157": {
+      "author": "wangjy0116 <wangjiayi2025@ia.ac.cn>"
+    }
+  },
+  "sessions": {
+    "s_ee115f974a46fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23095-65e6-76d2-a88b-0750ca5074c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}
