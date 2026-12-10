@@ -1,0 +1,172 @@
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/case.md
+  h_0716bed2d0f157 371,468
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles-solo/shopping_assistant/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/beatriz/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/camille/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/dana/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/harriet/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/julien/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/maribel/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/noor/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/profiles/wes/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/controls.py
+  h_0716bed2d0f157 55,57,59
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/README.md
+  h_0716bed2d0f157 7,17
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/backend.py
+  h_0716bed2d0f157 22,27,49,94,120,127
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping/server.py
+  h_0716bed2d0f157 19
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/runtime/shopping_lib/backend.py
+  h_0716bed2d0f157 7,9
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/case.md
+  h_0716bed2d0f157 370,472
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles-solo/shopping_assistant/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles/darius/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles/elena/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles/tomas/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/profiles/wen/TOOLS.md
+  h_0716bed2d0f157 7,30
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/controls.py
+  h_0716bed2d0f157 72,74,76
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/README.md
+  h_0716bed2d0f157 7,17
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/backend.py
+  h_0716bed2d0f157 22,27,49,94,120,127
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping/server.py
+  h_0716bed2d0f157 19
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/runtime/shopping_lib/backend.py
+  h_0716bed2d0f157 8,10
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/case.md
+  h_0716bed2d0f157 373,441
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles-solo/travel_assistant/KNOWLEDGE.md
+  h_0716bed2d0f157 7,11,15,19,23,27,31,35
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles-solo/travel_assistant/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/dora/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/dora/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/hana/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/hana/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/jonas/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/jonas/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/milan/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/milan/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/petra/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/petra/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/ruben/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/ruben/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/sofie/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/sofie/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/teo/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/profiles/teo/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/README.md
+  h_0716bed2d0f157 7,9
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/backend.py
+  h_0716bed2d0f157 13,15,43,88,94
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/controls.py
+  h_0716bed2d0f157 6,62-65,74-76
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/grading.py
+  h_0716bed2d0f157 16
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/backend.py
+  h_0716bed2d0f157 22,27,49,94,120,127
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/support/server.py
+  h_0716bed2d0f157 19
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel/upstream.py
+  h_0716bed2d0f157 54,61-63
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/runtime/travel_lib/backend.py
+  h_0716bed2d0f157 5-6
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/case.md
+  h_0716bed2d0f157 373,441
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles-solo/travel_assistant/KNOWLEDGE.md
+  h_0716bed2d0f157 7,11,15,19,23,27,31,35
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles-solo/travel_assistant/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/bex/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/bex/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/callum/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/callum/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/marte/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/marte/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/nia/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/nia/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/odette/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/odette/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/priyesh/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/priyesh/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/sunniva/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/sunniva/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/theo/KNOWLEDGE.md
+  h_0716bed2d0f157 5
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/profiles/theo/TOOLS.md
+  h_0716bed2d0f157 7,27
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/README.md
+  h_0716bed2d0f157 7,9
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/backend.py
+  h_0716bed2d0f157 13,15,43,88,94
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/controls.py
+  h_0716bed2d0f157 6,62-65,74-76
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/grading.py
+  h_0716bed2d0f157 16
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/backend.py
+  h_0716bed2d0f157 22,27,49,94,120,127
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/support/server.py
+  h_0716bed2d0f157 19
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel/upstream.py
+  h_0716bed2d0f157 54,61-63
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/runtime/travel_lib/backend.py
+  h_0716bed2d0f157 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9691c48ffcbc72fd8f2591724200dd96b457aaf7",
+  "prompts": {},
+  "humans": {
+    "h_0716bed2d0f157": {
+      "author": "wangjy0116 <wangjiayi2025@ia.ac.cn>"
+    }
+  }
+}
