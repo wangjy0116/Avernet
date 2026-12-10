@@ -1,0 +1,20 @@
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/case.md
+  h_0716bed2d0f157 467,471
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/case.md
+  h_0716bed2d0f157 471,475
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/case.md
+  h_0716bed2d0f157 440,444
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/case.md
+  h_0716bed2d0f157 440,444
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "254b9b81fab12eb3cbf9e3254f672dc8c265bfb1",
+  "prompts": {},
+  "humans": {
+    "h_0716bed2d0f157": {
+      "author": "wangjy0116 <wangjiayi2025@ia.ac.cn>"
+    }
+  }
+}
