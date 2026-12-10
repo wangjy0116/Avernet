@@ -1,0 +1,70 @@
+apps/evolverun/bench-case/bcn-bench-case/task_05_a2a_connectivity/case.md
+  s_ee115f974a46fb::t_8c444de34dae6c 36-39
+apps/evolverun/bench-case/bcn-bench-case/task_07_acquisition_decision/case.md
+  s_ee115f974a46fb::t_33298a078f3905 283-299
+apps/evolverun/bench-case/bcn-bench-case/task_08_traffic_accident/case.md
+  s_ee115f974a46fb::t_26aa13e4127bf3 283-299
+apps/evolverun/bench-case/bcn-bench-case/task_09_scheduling_four_windows/case.md
+  s_ee115f974a46fb::t_524da2fe558e52 285-301
+apps/evolverun/bench-case/bcn-bench-case/task_10_scheduling_two_windows/case.md
+  s_ee115f974a46fb::t_e7071a9d49afac 285-301
+apps/evolverun/bench-case/bcn-bench-case/task_11_click_parallel_development/case.md
+  s_ee115f974a46fb::t_734ede9dcadee7 290-306
+apps/evolverun/bench-case/bcn-bench-case/task_12_react_hook_form_parallel_development/case.md
+  s_ee115f974a46fb::t_42947301c942d3 291-307
+apps/evolverun/bench-case/bcn-bench-case/task_13_release_queue_oversub/case.md
+  s_ee115f974a46fb::t_8a163fffc2b5d1 278-294
+apps/evolverun/bench-case/bcn-bench-case/task_14_release_queue_volunteer/case.md
+  s_ee115f974a46fb::t_bfe2f027024536 278-294
+apps/evolverun/bench-case/bcn-bench-case/task_15_wedding_brunch_shopping/case.md
+  s_ee115f974a46fb::t_dba4d2cfbf901b 277-293
+apps/evolverun/bench-case/bcn-bench-case/task_16_silent_side_shopping/case.md
+  s_ee115f974a46fb::t_84bc960d33ed8a 277-293
+apps/evolverun/bench-case/bcn-bench-case/task_17_insulin_single_room_travel/case.md
+  s_ee115f974a46fb::t_61bf413db57ede 276-292
+apps/evolverun/bench-case/bcn-bench-case/task_18_second_weekend_rally_travel/case.md
+  s_ee115f974a46fb::t_cb03a21ca578ca 276-292
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/SKILL.md
+  s_ee115f974a46fb::t_913d4edc45c69b 14
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/references/local.md
+  s_ee115f974a46fb::t_bd3e357e296e44 63-69
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/agents.py
+  s_ee115f974a46fb::t_b20d395a3787f4 122,134-143
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/direct-tool/index.js
+  s_ee115f974a46fb::t_eef72a8def8246 6,12,14,16,26-28,30-38
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/direct_async.py
+  s_ee115f974a46fb::t_5b65c5cbcad4a9 1-56
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/direct_async_evidence.py
+  s_ee115f974a46fb::t_4cab4fb9103a79 1-108
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/direct_async_turns.py
+  s_ee115f974a46fb::t_d7a628ee0fd4d8 1-66
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/direct_chat.py
+  s_ee115f974a46fb::t_e914eeddabc396 32,39-42,45-48,51,56,61,134-137,153-163
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/scripts/adapters/local/direct_runtime.py
+  s_ee115f974a46fb::t_6be5836a96e568 9-10,16,25-26,44-47,50,52-55,59-63,132-135,162-180,182
+apps/evolverun/clawweb-skills/clawevolve-skills/clawbench-bcn/tests/test_direct_async.py
+  s_ee115f974a46fb::t_50bc594ab89450 1-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4e86a87dba1da665d14fd449a85cbcb47c8ebfbf",
+  "prompts": {},
+  "sessions": {
+    "s_ee115f974a46fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23095-65e6-76d2-a88b-0750ca5074c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjy0116 <wangjiayi2025@ia.ac.cn>"
+    }
+  },
+  "trace_turns": {
+    "t_0e87b1baf74ff6": 341,
+    "t_4fa5d0265b77a6": 341,
+    "t_7b7ffbf650b0d1": 353,
+    "t_9ba3b3ba09f5b0": 338,
+    "t_ae0dc42adb9b35": 352
+  }
+}
